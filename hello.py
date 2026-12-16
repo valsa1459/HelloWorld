@@ -1,1 +1,1 @@
-print ("Hello World Iam pushing new changes")
+print ("Hello World , Iam pushing new changes. This is my second commit to the repository. I am learning how to use git and GitHub.")
